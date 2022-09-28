@@ -67,7 +67,7 @@ Instructions are taken from <http://wiki.ros.org/noetic/Installation/Ubuntu>
 
 ```bash
 sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
-sudo apt update && sudo apt install curl
+sudo apt install curl
 curl -s https://raw.githubusercontent.com/ros/rosdistro/master/ros.asc | sudo apt-key add -
 ```
 
@@ -155,5 +155,5 @@ sudo udevadm control --reload-rules && udevadm trigger
 
 ```bash
 # Must be sourced in every terminal (or inside `~/.bashrc`)
-source devel/local_setup.bash
+source devel/setup.bash
 ```
