@@ -51,9 +51,9 @@ git clone https://github.com/snt-spacer/phantomx_pincher.git -b ros1
 bash phantomx_pincher/.docker/host/install_docker.bash
 # Run a Docker container (a prebuilt image will be downloaded by default)
 bash phantomx_pincher/.docker/run.bash
-# If you want to edit local files persistently and run them inside Docker
+# [Alternative] If you want to edit local files persistently and run them inside Docker
 bash phantomx_pincher/.docker/devel.bash
-# If you want to build a new Docker image using your local changes
+# [Optional] If you want to build a new Docker image using your local changes
 bash phantomx_pincher/.docker/build.bash
 ```
 
