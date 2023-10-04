@@ -1,1 +1,1 @@
-1. [**Installation Instructions**](https://github.com/snt-spacer/phantomx_pincher/wiki/Installation-Instructions)
+ 
